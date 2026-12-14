@@ -1,0 +1,4 @@
+interface:
+  display_name: "Launch Film"
+  short_description: "Direct, edit, mix and audit product launch films"
+  default_prompt: "Use $launch-film to turn this brief and source material into an original product film and review the rendered cut with sound."

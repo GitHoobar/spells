@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env*
+/work/
+/build/
+/renders/
+*.wav
+*.mp4
+*.mov
+*.m4a
+*.aiff
+*.mkv
+
+.ruff_cache/
+!docs/phase.mp4
